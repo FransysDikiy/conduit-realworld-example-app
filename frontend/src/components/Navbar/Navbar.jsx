@@ -22,6 +22,7 @@ function Navbar() {
           {isAuth && (
             <>
               <NavItem text="New Article" icon="ion-compose" url="/editor" />
+              <NavItem text="Settings" icon="ion-gear-a" url="/settings" />
               <DropdownMenu />
             </>
           )}
