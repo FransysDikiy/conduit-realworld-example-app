@@ -28,7 +28,7 @@ function Navbar() {
 
           {!isAuth && (
             <>
-              <NavItem text="Login" icon="ion-log-in" url="/login" />
+              <NavItem text="Sign in" icon="ion-log-in" url="/login" />
               <NavItem text="Sign up" url="/register" />
             </>
           )}
