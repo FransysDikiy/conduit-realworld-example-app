@@ -61,7 +61,7 @@ function ArticleEditorForm() {
       <fieldset>
         {errorMessage && <span className="error-messages">{errorMessage}</span>}
         <FormFieldset
-          placeholder="Article Title"
+          placeholder="Title"
           name="title"
           required
           value={title}
