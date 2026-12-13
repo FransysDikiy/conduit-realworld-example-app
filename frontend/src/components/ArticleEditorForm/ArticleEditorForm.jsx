@@ -100,7 +100,7 @@ function ArticleEditorForm() {
         </FormFieldset>
 
         <button className="btn btn-lg pull-xs-right btn-primary" type="submit">
-          {slug ? "Update Article" : "Publish Article"}
+          {slug ? "Update Article" : "Publish"}
         </button>
       </fieldset>
     </form>
