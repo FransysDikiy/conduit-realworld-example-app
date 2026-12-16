@@ -191,9 +191,6 @@ const updateArticle = async (req, res, next) => {
     const { title, description, body } = req.body.article;
     if (title) {
       article.slug = slugify(title);
-      if (title) {
-      article.slug = slugify(title);
-    }
     }
     if (description) article.description = description;
     if (body) article.body = body;
