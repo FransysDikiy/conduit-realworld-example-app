@@ -45,7 +45,7 @@ const createComment = async (req, res, next) => {
     const article = await Article.findOne({ where: { slug: slug } });
     if (!article) throw new NotFoundError("Article");
 
-    const comment = await Comment.create({
+    const comment = await Comment.build({
       body: body,
       articleId: article.id,
       userId: loggedUser.id,
