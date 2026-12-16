@@ -4,6 +4,7 @@ import toggleFav from "../../services/toggleFav";
 
 function FavButton({ favorited, favoritesCount, handler, right, slug, text }) {
   const [loading, setLoading] = useState(false);
+  const [shownCount] = useState(favoritesCount);
   const { headers, isAuth } = useAuth();
 
   const buttonPosition = right ? "pull-xs-right" : "";
@@ -28,7 +29,7 @@ function FavButton({ favorited, favoritesCount, handler, right, slug, text }) {
       onClick={handleClick}
     >
       <i className="ion-heart"></i> {buttonText}
-      <span className="counter"> ( {favoritesCount} )</span>
+      <span className="counter"> ( {shownCount} )</span>
     </button>
   );
 }
