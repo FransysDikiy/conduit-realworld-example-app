@@ -132,7 +132,7 @@ const articlesFeed = async (req, res, next) => {
       limit: parseInt(limit),
       offset: offset * limit,
       order: [["createdAt", "DESC"]],
-      where: { userId: authors.map((author) => author.id) },
+      where: { userId: authors.slice(1).map((author) => author.id) },
     });
 
     for (const article of articles.rows) {
