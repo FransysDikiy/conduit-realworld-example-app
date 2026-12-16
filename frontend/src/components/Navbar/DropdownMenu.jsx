@@ -10,7 +10,7 @@ function DropdownMenu() {
   const { username, image } = loggedUser || {};
 
   const logout = () => {
-    setAuthState(userLogout);
+     userLogout();
   };
 
   const handleClick = () => {
